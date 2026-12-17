@@ -177,3 +177,8 @@ This section supersedes any earlier wording in this README that suggests buyers 
 - Future enquiries, quotation requests, orders or bookings must be designed for guest-first use. Collect only the contact and fulfilment details necessary for a particular request; do not turn this into mandatory buyer account registration.
 
 The existing CUSTOMER role, customer profile, registration route and dashboards are legacy implementation elements. This decision does not silently delete existing records or change the live database. Their retirement or migration requires a reviewed implementation plan and additive/safe database migration.
+
+## Governance
+
+- [Project Governance](docs/governance/PROJECT_GOVERNANCE.md)
+- [Inherited KONAM and KAP Policies](docs/governance/INHERITED_POLICIES.md)
